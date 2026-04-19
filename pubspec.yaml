@@ -1,0 +1,35 @@
+name: flu
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0 
+
+flutter:
+  uses-material-design: true
+
+ 
+  assets:
+    - assets/anasa.jpg
+    - assets/bot1.jpg
+    - assets/bot2.jpg
+    - assets/bot3.jpg
+    - assets/bot4.jpg
+    - assets/canta1.jpg
+    - assets/canta2.jpg
+    - assets/canta3.jpg
+    - assets/canta4.jpg
+    - assets/topuklu1.jpg
+    - assets/topuklu2.jpg
+    - assets/topuklu3.jpg
+    - assets/topuklu4.jpg
